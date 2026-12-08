@@ -12,7 +12,7 @@ A practical AI workflow formula that automates daily Solana market research and 
 node main.ts
 ```
 
-The program writes the formula (597 characters) to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, else `/output`).
+The program writes the formula (590 characters) to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR` when set, else `/output`).
 
 ---
 
